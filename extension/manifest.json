@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "FitMatch — Universal Size Assistant",
+  "version": "1.0.0",
+  "description": "One Body. Every Brand. The Right Fit. Recommends your shirt size across supported fashion retailers using your FitMatch measurement profile.",
+  "permissions": ["activeTab", "storage"],
+  "host_permissions": [
+    "https://*.hm.com/*",
+    "https://*.myraymond.com/*",
+    "https://*.zara.com/*",
+    "https://*.uniqlo.com/*",
+    "https://*.levi.in/*",
+    "https://*.westside.com/*",
+    "https://*.abfrl.in/*",
+    "https://*.only.in/*",
+    "https://*.veromoda.in/*",
+    "https://*.biba.in/*",
+    "https://*.uptownie.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FitMatch Size Assistant"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.hm.com/*",
+        "https://*.myraymond.com/*",
+        "https://*.zara.com/*",
+        "https://*.uniqlo.com/*",
+        "https://*.levi.in/*",
+        "https://*.westside.com/*",
+        "https://*.abfrl.in/*",
+        "https://*.only.in/*",
+        "https://*.veromoda.in/*",
+        "https://*.biba.in/*",
+        "https://*.uptownie.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

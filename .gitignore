@@ -1,0 +1,16 @@
+# Dependencies (never commit to GitHub — restored via `npm install`)
+node_modules/
+
+# Build & TypeScript cache outputs
+dist/
+*.tsbuildinfo
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db

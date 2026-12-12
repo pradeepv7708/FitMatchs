@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitMatch Extension</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="brand">Fit<span>Match</span></div>
+        <span id="status-pill" class="pill">Ready</span>
+      </header>
+
+      <section class="meta">
+        <div>Detected brand: <strong id="detected-brand">Detecting...</strong></div>
+        <div>Category: <strong id="detected-category">Shirts</strong></div>
+      </section>
+
+      <section id="result-box" class="card">
+        <div class="label">Your recommended size</div>
+        <div id="rec-size" class="size-value">—</div>
+        <div id="breakdown" class="breakdown"></div>
+        <p id="explanation" class="explanation"></p>
+      </section>
+
+      <section class="fallback">
+        <label for="manual-brand">Manual Brand Check Fallback</label>
+        <select id="manual-brand">
+          <option value="H&M">H&amp;M</option>
+          <option value="Raymond">Raymond</option>
+          <option value="Westside">Westside</option>
+          <option value="Zara">Zara</option>
+          <option value="Uniqlo">Uniqlo</option>
+          <option value="Levi's">Levi's</option>
+          <option value="Allen Solly">Allen Solly</option>
+          <option value="Peter England">Peter England</option>
+          <option value="Van Heusen">Van Heusen</option>
+          <option value="Louis Philippe">Louis Philippe</option>
+          <option value="ONLY">ONLY</option>
+          <option value="Vero Moda">Vero Moda</option>
+          <option value="Biba">Biba</option>
+          <option value="Uptownie">Uptownie</option>
+        </select>
+      </section>
+
+      <footer class="footer">
+        <a href="http://localhost:5173" target="_blank" rel="noreferrer" class="btn">
+          Open FitMatch Website
+        </a>
+      </footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
